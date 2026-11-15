@@ -2,7 +2,7 @@
 
 **Open tools from [Unagi Tech Inc.](https://www.unagi.tech)**（株式会社うなぎテック）
 
-Maya / Illustrator 向けなどの、小さくて使えるツールを公開する場です。  
+Maya / Illustrator / Obsidian 向けなどの、小さくて使えるツールを公開する場です。  
 配布の正本（ソースや Release の zip）は、各ツールのリポジトリに置きます。
 
 We ship small, practical tools for creators (starting with DCC apps).  
@@ -13,6 +13,7 @@ We ship small, practical tools for creators (starting with DCC apps).
 | Tool | What it does | Status |
 |------|----------------|--------|
 | [**EggWobble**](https://github.com/UnagiTechLab/egg-wobble) | Soft, low-frequency “fried egg” outlines for **Maya** & **Illustrator** | Released ([v1.2.1](https://github.com/UnagiTechLab/egg-wobble/releases/tag/v1.2.1)) |
+| [**Reload Current File**](https://github.com/UnagiTechLab/reload-current-file) | Reloads the open note in **Obsidian** when another program changes it on disk | Released ([1.0.2](https://github.com/UnagiTechLab/reload-current-file/releases/tag/1.0.2)), listed in [Obsidian Community plugins](https://community.obsidian.md/plugins/reload-current-file) |
 
 ## How we publish
 
@@ -31,7 +32,7 @@ When a tool is mirrored elsewhere, **GitHub is updated first**.
 
 各ツールの利用条件は、そのリポジトリの `LICENSE`／README を見てください。ここ（Org ページ）の一文より、個別リポが優先です。
 
-Not affiliated with Autodesk or Adobe.
+Not affiliated with Autodesk, Adobe or Obsidian.
 
 ## Links
 
