@@ -13,7 +13,9 @@ We ship small, practical tools for creators (starting with DCC apps).
 | Tool | What it does | Status |
 |------|----------------|--------|
 | [**EggWobble**](https://github.com/UnagiTechLab/egg-wobble) | Soft, low-frequency “fried egg” outlines for **Maya** & **Illustrator** | Released ([v1.2.1](https://github.com/UnagiTechLab/egg-wobble/releases/tag/v1.2.1)) |
-| [**Reload Current File**](https://github.com/UnagiTechLab/reload-current-file) | Reloads the open note in **Obsidian** when another program changes it on disk | Released ([1.0.2](https://github.com/UnagiTechLab/reload-current-file/releases/tag/1.0.2)), listed in [Obsidian Community plugins](https://community.obsidian.md/plugins/reload-current-file) |
+| [**Reload Current File**](https://github.com/UnagiTechLab/reload-current-file) | Reloads the open note in **Obsidian** when another program changes it on disk | Released ([1.0.3](https://github.com/UnagiTechLab/reload-current-file/releases/tag/1.0.3)), listed in [Obsidian Community plugins](https://community.obsidian.md/plugins/reload-current-file) |
+| [**Folder Image Gallery**](https://github.com/UnagiTechLab/folder-image-gallery) | Opens a folder in **Obsidian** as a gallery of its images and the images its notes embed | Released ([1.0.3](https://github.com/UnagiTechLab/folder-image-gallery/releases/tag/1.0.3)) |
+| [**Folder Readme Tooltip**](https://github.com/UnagiTechLab/folder-readme-tooltip) | Shows a folder's description from its README when you hover it in **Obsidian** | Released ([1.0.0](https://github.com/UnagiTechLab/folder-readme-tooltip/releases/tag/1.0.0)) |
 
 ## How we publish
 
