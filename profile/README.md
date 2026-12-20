@@ -3,7 +3,7 @@
 **Open tools from [Unagi Tech Inc.](https://www.unagi.tech)**（株式会社うなぎテック）
 
 Maya / Illustrator / Obsidian 向けなどの、小さくて使えるツールを公開する場です。  
-配布の正本（ソースや Release の zip）は、各ツールのリポジトリに置きます。
+ソースと Release のダウンロードファイルは、各ツールのリポジトリに置きます。
 
 We ship small, practical tools for creators (starting with DCC apps).  
 **This GitHub org hosts the canonical repos** — check each project’s Releases for packages.
@@ -20,12 +20,24 @@ We ship small, practical tools for creators (starting with DCC apps).
 
 ## How we publish
 
-1. **GitHub** … 各ツールのリポジトリ／Release（正本）
-2. **BOOTH** … ミラーや有料版: [unagitech.booth.pm](https://unagitech.booth.pm/)
-3. **Ko-fi** … 任意の応援・投げ銭: [ko-fi.com/unagitech](https://ko-fi.com/unagitech)
-4. Company site / blog / Note … 案内。zip は置かない
+1. **GitHub** … 各ツールのソースと、Release のダウンロードファイル
+2. **BOOTH** … 同じツールの配布ページや有料版: [unagitech.booth.pm](https://unagitech.booth.pm/)
+3. **Ko-fi** … 応援のページ: [ko-fi.com/unagitech](https://ko-fi.com/unagitech)
+4. Company site / blog / Note … ツールの案内です。
 
-When a tool is mirrored elsewhere, **GitHub is updated first**.
+ほかの場所にもツールを置くときは、GitHub を先に更新します。
+
+## Support
+
+ここで公開しているツールが、作業の助けに少しでもなっていたらうれしいです。
+
+気に入っていただけたら、[Ko-fi](https://ko-fi.com/unagitech) からコーヒーを一杯おごってもらえると励みになります。いただいた応援は、無料のツールを作り続けるために使います。
+
+We hope the tools shared here have helped your work, even a little.
+
+If you like them, a coffee on [Ko-fi](https://ko-fi.com/unagitech) would mean a lot to us. Your support helps us keep making free tools.
+
+[![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/unagitech)
 
 ## License & credit
 
