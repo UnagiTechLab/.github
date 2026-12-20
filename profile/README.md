@@ -6,7 +6,7 @@ Maya / Illustrator / Obsidian 向けなどの、小さくて使えるツール�
 ソースと Release のダウンロードファイルは、各ツールのリポジトリに置きます。
 
 We ship small, practical tools for creators (starting with DCC apps).  
-**This GitHub org hosts the canonical repos** — check each project’s Releases for packages.
+**This GitHub org hosts the repositories for these tools** — check each project’s Releases for packages.
 
 ## Tools
 
